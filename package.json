@@ -1,0 +1,3 @@
+{"name":"luxe-scent","private":true,"type":"module",
+"scripts":{"dev":"node --watch --env-file=.env server/dev.js","build":"cd client && npm install && npm run build"},
+"dependencies":{"express":"^4.21.0","mongoose":"^8.8.0","jsonwebtoken":"^9.0.2","bcryptjs":"^2.4.3","cors":"^2.8.5"}}

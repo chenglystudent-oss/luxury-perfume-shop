@@ -1,0 +1,9 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+@layer components{.btn{@apply rounded-2xl border border-rose-200 bg-gradient-to-br from-pink-200 via-white to-rose-100 px-5 py-2 font-serif text-base font-semibold tracking-wide text-plum shadow-md transition duration-200 hover:-translate-y-0.5 hover:shadow-lg}button:not(.btn){@apply rounded-xl border border-rose-200 bg-gradient-to-br from-pink-200 via-white to-rose-100 font-serif font-semibold tracking-wide text-plum shadow-sm transition duration-200 hover:-translate-y-0.5 hover:shadow-md}.field{@apply w-full rounded border border-mauve px-3 py-2}.wrap{@apply mx-auto max-w-5xl px-4}.title{@apply my-6 text-center font-serif text-2xl}}
+html{scroll-behavior:smooth}
+body{background:linear-gradient(135deg,#fff1f5 0%,#fff 48%,#ffe4ec 100%);background-attachment:fixed}
+nav.wrap{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);box-shadow:0 2px 8px rgba(73,24,51,.12)}
+.banner-image{position:relative;isolation:isolate;overflow:hidden}
+.banner-image::before{content:'';position:absolute;inset:-8%;z-index:-1;background:linear-gradient(rgba(48,0,35,.18),rgba(48,0,35,.18)),url('/images/site-background.png') center/cover no-repeat;animation:banner-zoom 16s ease-in-out infinite alternate}
+@keyframes banner-zoom{from{transform:scale(1)}to{transform:scale(1.12)}}
+@media (prefers-reduced-motion:reduce){.banner-image::before{animation:none}}
