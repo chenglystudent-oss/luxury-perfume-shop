@@ -5,7 +5,7 @@ body{background:linear-gradient(135deg,#fff1f5 0%,#fff 48%,#ffe4ec 100%);backgro
 nav.wrap{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);box-shadow:0 2px 8px rgba(73,24,51,.12)}
 .banner-image{position:relative;isolation:isolate;overflow:hidden}
 .banner-image::before{content:'';position:absolute;inset:-8%;z-index:-1;background:linear-gradient(rgba(48,0,35,.18),rgba(48,0,35,.18)),url('/images/site-background.png') center/cover no-repeat;animation:banner-zoom 16s ease-in-out infinite alternate}
-.hero-image::before{inset:-8%;background-color:#f4c5d2;background-image:linear-gradient(rgba(0,0,0,.04),rgba(0,0,0,.04)),url('/images/hero-background.jpg');background-size:auto,cover;background-position:center,50% 50%;filter:saturate(.95) contrast(1.1);animation:hero-card-in .8s ease-out both}
+.hero-image::before{inset:-8%;background-color:#f4c5d2;background-image:linear-gradient(rgba(0,0,0,.04),rgba(0,0,0,.04)),url('/images/hero-background.jpg');background-size:auto,90% auto;background-position:center,50% 50%;filter:saturate(.95) contrast(1.1);animation:hero-card-in .8s ease-out both}
 .hero-image>div{animation:hero-card-in .8s ease-out both}
 @keyframes banner-zoom{from{transform:scale(1)}to{transform:scale(1.12)}}
 @keyframes hero-card-in{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
